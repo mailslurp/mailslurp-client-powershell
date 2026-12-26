@@ -1,0 +1,43 @@
+# PageAgentPhoneNumber
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Content** | [**PhoneNumberDto[]**](PhoneNumberDto) |  | [optional] 
+**Pageable** | [**PageableObject**](PageableObject) |  | [optional] 
+**Total** | **Int64** |  | [optional] 
+**TotalElements** | **Int64** |  | 
+**TotalPages** | **Int32** |  | 
+**Last** | **Boolean** |  | [optional] 
+**Number** | **Int32** |  | [optional] 
+**Sort** | [**SortObject**](SortObject) |  | [optional] 
+**First** | **Boolean** |  | [optional] 
+**NumberOfElements** | **Int32** |  | [optional] 
+**Size** | **Int32** |  | [optional] 
+**Empty** | **Boolean** |  | [optional] 
+
+## Examples
+
+- Prepare the resource
+```powershell
+$PageAgentPhoneNumber = Initialize-maislurp-client-powershellPageAgentPhoneNumber  -Content null `
+ -Pageable null `
+ -Total null `
+ -TotalElements null `
+ -TotalPages null `
+ -Last null `
+ -Number null `
+ -Sort null `
+ -First null `
+ -NumberOfElements null `
+ -Size null `
+ -Empty null
+```
+
+- Convert the resource to JSON
+```powershell
+$PageAgentPhoneNumber | ConvertTo-JSON
+```
+
+[[Back to Model list]](../README#documentation-for-models) [[Back to API list]](../README#documentation-for-api-endpoints) [[Back to README]](../README)
+
